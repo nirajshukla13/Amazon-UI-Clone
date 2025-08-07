@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amazon Clone</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- navbar -->
+    <header>
+      <div class="navbar">
+        <div class="nav-logo border">
+          <div class="logo"></div>
+        </div>
+
+        <!-- address -->
+        <div class="nav-address border">
+          <p class="add-first">Deliver to Mumbai 400101</p>
+          <div class="add-icon">
+            <i class="fa-solid fa-location-dot"></i>
+            <p class="add-second">India</p>
+          </div>
+        </div>
+
+        <!-- search bar -->
+        <div class="nav-search">
+          <select class="search-select">
+            <option>All</option>
+          </select>
+          <input placeholder="Search Amazon" class="search-input" />
+          <div class="search-icon">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+        </div>
+
+        <!-- Account Sign-In -->
+        <div class="nav-signin border">
+          <p><span>Hello, sign in</span></p>
+          <p class="nav-second">Account & Lists</p>
+        </div>
+
+        <!-- Returns & Orders -->
+        <div class="nav-return border">
+          <p><span>Returns</span></p>
+          <p class="nav-second">& Orders</p>
+        </div>
+
+        <!-- Cart -->
+        <div class="nav-cart border">
+          <i class="fa-solid fa-cart-shopping"></i>
+          Cart
+        </div>
+      </div>
+    </header>
+    <!-- navbar done -->
+
+    <!-- panel starts here -->
+    <div class="panel">
+      <div class="panel-all">
+        <i class="fa-solid fa-bars"></i>
+        All
+      </div>
+      <div class="panel-ops">
+        <p>Today's Deals</p>
+        <p>Mobiles</p>
+        <p>Customer Service</p>
+        <p>Electronics</p>
+        <p>Computers</p>
+        <p>Laptops</p>
+        <p>Fashion</p>
+      </div>
+      <div class="panel-deals">Shop deals in Electronics</div>
+    </div>
+    <!-- panel ends here -->
+
+    <!-- herosection -->
+    <div class="herosection">
+      <div class="hero-message">
+        <p>
+          Welcome to Amazon Clone.
+          <a href="https://www.amazon.in/" target="_blank"
+            >Click here to go on amazon.in</a
+          >
+        </p>
+      </div>
+    </div>
+    <!-- heresection ends here -->
+
+    <!-- main -->
+    <main>
+      <div id="content">
+        <div class="contentbox">
+          <div class="text-box">
+            <h2>Health & Personal Care</h2>
+          </div>
+          <div class="img-box">
+            <img
+              src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80"
+              alt="Health"
+            />
+          </div>
+          <p class="see-more">See more</p>
+        </div>
+
+        <div class="contentbox">
+          <div class="text-box">
+            <h2>Electronics</h2>
+          </div>
+          <div class="img-box">
+            <img
+              src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80"
+              alt="Electronics"
+            />
+          </div>
+          <p class="see-more">See more</p>
+        </div>
+
+        <div class="contentbox">
+          <div class="text-box">
+            <h2>Fashion</h2>
+          </div>
+          <div class="img-box">
+            <img
+              src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=800&q=80"
+              alt="Fashion"
+            />
+          </div>
+          <p class="see-more">See more</p>
+        </div>
+
+        <div class="contentbox">
+          <div class="text-box">
+            <h2>Home & Kitchen</h2>
+          </div>
+          <div class="img-box">
+            <img
+              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
+              alt="Home & Kitchen"
+            />
+          </div>
+          <p class="see-more">See more</p>
+        </div>
+
+        <div class="contentbox">
+          <div class="text-box">
+            <h2>Books & Stationery</h2>
+          </div>
+          <div class="img-box">
+            <img
+              src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80"
+              alt="Books and Stationery"
+            />
+          </div>
+          <p class="see-more">See more</p>
+        </div>
+
+        <div class="contentbox">
+          <div class="text-box">
+            <h2>Sports & Outdoors</h2>
+          </div>
+          <div class="img-box">
+            <img
+              src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=80"
+              alt="Sports & Outdoors"
+            />
+          </div>
+          <p class="see-more">See more</p>
+        </div>
+      </div>
+      <!-- Back to Top Button -->
+      <div id="backToTopSection">
+        <a href="#top" class="back-link">Back to Top</a>
+      </div>
+
+      <script>
+        const backToTopSection = document.getElementById("backToTopSection");
+
+        window.addEventListener("scroll", () => {
+          if (window.scrollY > 200) {
+            backToTopSection.style.display = "block";
+          } else {
+            backToTopSection.style.display = "none";
+          }
+        });
+        backToTopSection.addEventListener("click", (e) => {
+          e.preventDefault();
+          window.scrollTo({
+            top: 0,
+            behavior: "smooth",
+          });
+        });
+      </script>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Get to Know Us</h3>
+          <ul>
+            <li><a href="#">About Amazon</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press Releases</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>Connect with Us</h3>
+          <ul>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Instagram</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>Make Money with Us</h3>
+          <ul>
+            <li><a href="#">Sell on Amazon</a></li>
+            <li><a href="#">Become an Affiliate</a></li>
+            <li><a href="#">Advertise Your Products</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>Let Us Help You</h3>
+          <ul>
+            <li><a href="#">Your Account</a></li>
+            <li><a href="#">Returns Centre</a></li>
+            <li><a href="#">Help</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 Amazon Clone by Niraj. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,413 @@
+* {
+  margin: 0;
+  font-family: Arial;
+  box-sizing: border-box;
+}
+
+/*navbar styling */
+
+.navbar {
+  height: 56px;
+  background-color: #0f1111;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.nav-logo {
+  height: 50px;
+  width: 100px;
+}
+
+.logo {
+  background-image: url("amazon_logo.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 50px;
+  width: 100%;
+  filter: invert(1);
+}
+
+.border {
+  border: 1.5px solid transparent;
+}
+
+.border:hover {
+  border: 1.5px solid white;
+}
+
+/*Location Section */
+.add-first {
+  color: #cccccc;
+  font-size: 0.85rem;
+  margin-left: 15px;
+}
+
+.add-second {
+  font-size: 1rem;
+  margin-left: 3px;
+}
+
+.add-icon {
+  display: flex;
+  align-items: center;
+}
+
+/*Search Bar */
+
+.nav-search {
+  display: flex;
+  justify-content: space-evenly;
+  background-color: pink;
+  width: 620px;
+  height: 40px;
+  border-radius: 4px;
+}
+
+.search-select {
+  background-color: #f3f3f3;
+  width: 50px;
+  text-align: center;
+  border: none;
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+}
+
+.search-input {
+  width: 100%;
+  font-size: 1rem;
+  border: none;
+}
+
+.search-icon {
+  width: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  background-color: #febd68;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+  color: #0f1111;
+}
+
+.nav-search:hover {
+  border: 2px solid orange;
+}
+
+/*Sign-in */
+span {
+  font-size: 0.7rem;
+}
+
+.nav-second {
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+/*Cart */
+.nav-cart i {
+  font-size: 30px;
+}
+
+.nav-cart {
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+/* navbar-ends here */
+
+/* panel starts here */
+
+.panel {
+  height: 35px;
+  background-color: #232f3e;
+  display: flex;
+  color: white;
+  align-items: center;
+  padding: 0 20px;
+  gap: 20px; /* optional */
+}
+
+.panel p:hover {
+  border: 1.5px solid white;
+}
+
+.panel-all {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.panel-all:hover {
+  border: 1.5px solid white;
+}
+
+.panel-ops {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap; 
+}
+
+.panel-ops p {
+  margin: 0;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.panel-deals {
+  margin-left: auto;
+  font-weight: bold;
+  cursor: pointer;
+}
+.panel-deals:hover {
+  border: 1.5px solid white;
+}
+ /* Panel ends here */
+   
+ /* heroSection */
+ .herosection {
+  position: relative;
+  height: 380px;
+  width: 100%;
+  background-image: url("heroimage.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-message {
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  
+  background-color: #cccccc;
+  color: black;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  width: 96.3%;
+}
+
+
+
+/*Content Section */
+#content {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  background-color: #f8f8f8;
+}
+
+.contentbox {
+  width: 400px;
+  height: 400px;
+  border: 1px solid black;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  transition: transform 0.3s ease;
+  position: relative;
+}
+
+.contentbox:hover {
+  transform: scale(1.03);
+}
+
+.text-box {
+  padding: 15px;
+  background-color: #007185;
+  color: white;
+}
+
+.text-box h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.img-box {
+  flex-grow: 1;
+  overflow: hidden;
+}
+
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* For the separate "See more" in the last box */
+.see-more {
+  margin: 10px 15px;
+  color: #007185;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 0.95rem;
+  align-self: flex-start;
+}
+
+.see-more:hover {
+  text-decoration: underline;
+}
+
+/*Content Section ends here */
+
+/* BackToTop */
+#backToTopSection {
+  background-color: #007185; /* same as navbar */
+  padding: 5px 0;
+  text-align: center;
+}
+
+.back-link {
+  color: white;
+  font-size: 1.2rem;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.back-link:hover {
+  color: #ffcc00; 
+}
+
+
+
+
+/*Footer */
+footer {
+  background-color: #232f3e;
+  color: white;
+  padding: 40px 20px 20px;
+  font-size: 14px;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 20px;
+  text-align: left;
+}
+
+.footer-section h3 {
+  color: #fff;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+  color: #ddd;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-section ul li a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  border-top: 1px solid #444;
+  margin-top: 30px;
+  padding-top: 15px;
+  text-align: center;
+  color: #aaa;
+  font-size: 12px;
+}
+
+
+/* For tablets and below (<= 1024px) */
+@media (max-width: 1024px) {
+  .contentbox {
+    width: 45%;
+  }
+
+  .footer-content {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .footer-section {
+    width: 45%;
+  }
+}
+
+/* For mobile devices (<= 768px) */
+@media (max-width: 768px) {
+  #content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contentbox {
+    width: 90%;
+    height: auto;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-section {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .text-box h2 {
+    font-size: 1rem;
+  }
+
+  .read-more {
+    font-size: 0.75rem;
+    padding: 5px 10px;
+  }
+}
+
+/* For small phones (<= 480px) */
+@media (max-width: 480px) {
+  .contentbox {
+    width: 95%;
+  }
+
+  .text-box {
+    padding: 10px;
+  }
+
+  .text-box h2 {
+    font-size: 0.95rem;
+  }
+
+  .footer-section h3 {
+    font-size: 15px;
+  }
+
+  .footer-section ul li {
+    font-size: 13px;
+  }
+
+  .footer-bottom {
+    font-size: 11px;
+  }
+}
+
+
+
